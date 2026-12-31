@@ -49,8 +49,8 @@ If the model is already on your PC, Shobdo finds it and does not download it aga
 3. Listen and fix. Click a word to hear it, drag its edges to change the timing, or edit its text. Words where the voice and the script may differ are marked for you.
 4. Click **Export SRT** and import the file into Premiere Pro, CapCut, DaVinci Resolve or any editor that reads SRT.
 
-**Voice files:** WAV, MP3, M4A, AAC, FLAC, OGG, OPUS, WMA, MP4, MKV, MOV, WEBM
-**Script files:** TXT or DOCX in Unicode Bangla (old Bijoy text must be converted first)
+- **Voice files:** WAV, MP3, M4A, AAC, FLAC, OGG, OPUS, WMA, MP4, MKV, MOV, WEBM
+- **Script files:** TXT or DOCX in Unicode Bangla (old Bijoy text must be converted first)
 
 No files of your own yet? Try the ones in [`examples`](examples).
 
