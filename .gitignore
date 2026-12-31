@@ -1,0 +1,6 @@
+.venv/
+out/
+release/
+redist/
+__pycache__/
+*.pyc
